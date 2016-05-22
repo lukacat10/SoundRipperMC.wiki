@@ -1,0 +1,1 @@
+If you need help on topic not mentioned on the wiki please add a new issue about missing content on the wiki section and I will add it ASAP.
